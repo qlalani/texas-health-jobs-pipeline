@@ -1,0 +1,48 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tx-ppp-pipeline"
+version = "2.0.0"
+description = "Standalone Python data engineering pipeline assembling 10 public datasets into a validated Texas & DFW health care employment panel (2017-2022)."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "duckdb>=1.1.0",
+    "polars>=1.10.0",
+    "pyarrow>=17.0.0",
+    "numpy>=1.26.0",
+    "pydantic>=2.8.0",
+    "httpx>=0.27.0",
+    "beautifulsoup4>=4.12.0",
+    "xlrd>=2.0.1",
+    "openpyxl>=3.1.0",
+    "pyshp>=2.3.1",
+    "shapely>=2.0.0",
+]
+
+[project.scripts]
+tx-ppp-pipeline = "tx_ppp_pipeline.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+    "ruff>=0.6.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tx_ppp_pipeline"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = ["integration: checks requiring published data/published/ Parquet artifacts"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]

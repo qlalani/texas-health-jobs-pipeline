@@ -1,0 +1,551 @@
+{
+  "schema_version": "2.0.0",
+  "generated_utc": "2026-12-27T14:44:28Z",
+  "state_abbr": "TX",
+  "state_name": "Texas",
+  "state_fips": "48",
+  "dfw_cbsa_code": "19100",
+  "dfw_fips": [
+    "48085",
+    "48113",
+    "48121",
+    "48139",
+    "48231",
+    "48251",
+    "48257",
+    "48367",
+    "48397",
+    "48439",
+    "48497"
+  ],
+  "years_full": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+  ],
+  "all_sector_codes": [
+    "HC_621_623",
+    "62",
+    "621",
+    "622",
+    "623",
+    "624",
+    "6211",
+    "6212",
+    "6213",
+    "6214",
+    "6216",
+    "SOCWORK_6241_6243",
+    "6244",
+    "54",
+    "72",
+    "44_45",
+    "23"
+  ],
+  "factor_levels": {
+    "ppp_tercile": [
+      "Mid",
+      "Low",
+      "High"
+    ],
+    "elig_tercile": [
+      "Mid",
+      "Low",
+      "High"
+    ],
+    "ppp_tercile_ex_ic": [
+      "Mid",
+      "Low",
+      "High"
+    ],
+    "ppp_tercile_ex_ha": [
+      "Mid",
+      "Low",
+      "High"
+    ],
+    "sub_tercile": [
+      "Mid",
+      "Low",
+      "High"
+    ],
+    "ppp_tercile_ordered": [
+      "Low",
+      "Mid",
+      "High"
+    ],
+    "elig_tercile_ordered": [
+      "Low",
+      "Mid",
+      "High"
+    ]
+  },
+  "geo": {
+    "path": "geo/tx_counties_2020_20m.geojson",
+    "features": 254,
+    "crs": "EPSG:4269",
+    "bytes": 133404,
+    "checksum": "29a4a05d8727347d9a38fad5af7690fb7aa45c305bd3a6448c29884c03db6095"
+  },
+  "tables": {
+    "county_table": {
+      "path": "tables/county_table.parquet",
+      "rows": 254,
+      "cols": 111,
+      "bytes": 146564,
+      "checksum": "a8601137bffaaf921b0feb82b1e65784d6c20b6222790fcbaa3d3eb58376b285",
+      "primary_key": [
+        "fips"
+      ]
+    },
+    "dfw_county_table": {
+      "path": "tables/dfw_county_table.parquet",
+      "rows": 11,
+      "cols": 29,
+      "bytes": 12238,
+      "checksum": "5cba530db3343d9fb3f6584d7c960f8dc12d3bc1d26dae2eb7dca1b7a268f6f1",
+      "primary_key": [
+        "fips"
+      ]
+    },
+    "dfw_vs_tx_summary": {
+      "path": "tables/dfw_vs_tx_summary.parquet",
+      "rows": 3,
+      "cols": 24,
+      "bytes": 9302,
+      "checksum": "7e38c93a8326eb02671a7967349742b162430da45feff3f42d2c195daca3e113",
+      "primary_key": []
+    },
+    "exclusion_summary": {
+      "path": "tables/exclusion_summary.parquet",
+      "rows": 3,
+      "cols": 2,
+      "bytes": 1222,
+      "checksum": "971eacca6a3c59f67cec983ffa2a16cb491b736e738cb6d9d6eeda5233a3b799",
+      "primary_key": []
+    },
+    "fdic_bank_summary": {
+      "path": "tables/fdic_bank_summary.parquet",
+      "rows": 504,
+      "cols": 10,
+      "bytes": 20938,
+      "checksum": "051f22e395e463bdf90a5b728203b87140620aaa8e64ec2047df1b080d8050a8",
+      "primary_key": [
+        "cert",
+        "bank_label",
+        "asset_tier",
+        "direct_sba_match"
+      ]
+    },
+    "fdic_top_bank_shares": {
+      "path": "tables/fdic_top_bank_shares.parquet",
+      "rows": 147,
+      "cols": 26,
+      "bytes": 13879,
+      "checksum": "4b621a439720e36226ce7600110210473033b4fa499a710af1791164036adf25",
+      "primary_key": [
+        "fips"
+      ]
+    },
+    "mob_qtr": {
+      "path": "tables/mob_qtr.parquet",
+      "rows": 2513,
+      "cols": 10,
+      "bytes": 41923,
+      "checksum": "ee17ac15ae4043dcd30da5b1886ade111b8121aa18683140c7edeea011c8b9ff",
+      "primary_key": [
+        "fips",
+        "year",
+        "qtr"
+      ]
+    },
+    "nyt_county_qtr": {
+      "path": "tables/nyt_county_qtr.parquet",
+      "rows": 2906,
+      "cols": 10,
+      "bytes": 27121,
+      "checksum": "103322580363e445591f9f87dddfa17400a39f4169f4900eb29f85d106fb1676",
+      "primary_key": [
+        "fips",
+        "year",
+        "qtr"
+      ]
+    },
+    "panel_2019_2020": {
+      "path": "tables/panel_2019_2020.parquet",
+      "rows": 1600,
+      "cols": 171,
+      "bytes": 339044,
+      "checksum": "b9bc0363bcc8ebff9a60d504bc6a20fbf6791673efe3e6d55f4e9206baec73b5",
+      "primary_key": [
+        "fips",
+        "year",
+        "qtr"
+      ]
+    },
+    "panel_event_16q": {
+      "path": "tables/panel_event_16q.parquet",
+      "rows": 3189,
+      "cols": 171,
+      "bytes": 511715,
+      "checksum": "e462f80ee44c79c23f1abaa65b6fca0cd855f86c0db89c1ee4117201c57744ae",
+      "primary_key": [
+        "fips",
+        "year",
+        "qtr"
+      ]
+    },
+    "panel_event_24q": {
+      "path": "tables/panel_event_24q.parquet",
+      "rows": 4752,
+      "cols": 171,
+      "bytes": 675992,
+      "checksum": "a1115a35a64c4f16859925da12b6beaaa4b06cc82e6a5c3df525d977b33d4ea3",
+      "primary_key": [
+        "fips",
+        "year",
+        "qtr"
+      ]
+    },
+    "panel_full": {
+      "path": "tables/panel_full.parquet",
+      "rows": 6096,
+      "cols": 171,
+      "bytes": 746762,
+      "checksum": "884ff51831d54bd121a62bc22c9e1dd4fe28bd45d2b4e185b2647e41264f9720",
+      "primary_key": [
+        "fips",
+        "year",
+        "qtr"
+      ]
+    },
+    "panel_monthly_hc": {
+      "path": "tables/panel_monthly_hc.parquet",
+      "rows": 18288,
+      "cols": 30,
+      "bytes": 116212,
+      "checksum": "183f09cd341cdbffd6c21970d66ee1737b7a0ea0624b85703171389849ce5245",
+      "primary_key": [
+        "fips",
+        "year",
+        "month"
+      ]
+    },
+    "panel_subsector": {
+      "path": "tables/panel_subsector.parquet",
+      "rows": 18288,
+      "cols": 44,
+      "bytes": 387622,
+      "checksum": "7ccfbd1e738c873697920332b41f3177a1896b6dee3cac63697b6837bbb72b21",
+      "primary_key": [
+        "fips",
+        "naics3",
+        "year",
+        "qtr"
+      ]
+    },
+    "panel_tiers_monthly": {
+      "path": "tables/panel_tiers_monthly.parquet",
+      "rows": 271656,
+      "cols": 30,
+      "bytes": 1066541,
+      "checksum": "b94060ce985b77ad79a3de2e54a1ee5ac555900f739bd69c17dce8184712e3d4",
+      "primary_key": [
+        "fips",
+        "year",
+        "month",
+        "sector_code"
+      ]
+    },
+    "panel_tiers_qtr": {
+      "path": "tables/panel_tiers_qtr.parquet",
+      "rows": 90552,
+      "cols": 67,
+      "bytes": 1860494,
+      "checksum": "b1f7232119879d22a43ea5c972eee241ad35ab78cb73d39b67663a3dd342fb64",
+      "primary_key": [
+        "fips",
+        "year",
+        "qtr",
+        "sector_code"
+      ]
+    },
+    "sba_national_naics2_shares": {
+      "path": "tables/sba_national_naics2_shares.parquet",
+      "rows": 7,
+      "cols": 4,
+      "bytes": 1927,
+      "checksum": "163a0be997a77ca5ceafb715b8d320c37cc35afc00f2da35d98f65b8fd589f5e",
+      "primary_key": []
+    },
+    "tercile_cutoffs": {
+      "path": "tables/tercile_cutoffs.parquet",
+      "rows": 3,
+      "cols": 5,
+      "bytes": 2094,
+      "checksum": "cdcc47cbb06a77fd433e51c42cd32a831f0ad21f9cb39b975888dbb62b3950b4",
+      "primary_key": []
+    },
+    "tier_county_meta": {
+      "path": "tables/tier_county_meta.parquet",
+      "rows": 4318,
+      "cols": 48,
+      "bytes": 386533,
+      "checksum": "d191e87128bdadd092a7ae991cc5505c5ba50ce7128a5ab87ce3d6ea798acef5",
+      "primary_key": [
+        "fips",
+        "sector_code"
+      ]
+    }
+  },
+  "sba_audit": {
+    "state_abbr": "TX",
+    "public_hosp_regex": "hospital district|hospital authority",
+    "n_files_processed": 13,
+    "dedup_log": [
+      {
+        "file_name": "public_150k_plus_240930.csv",
+        "size_bytes": 452077279.0,
+        "content_hash": "3760a581dc3fd7ca12d09996aa360d749e075bcac517e5a6f7e92ae447a1cb8c",
+        "kept": true,
+        "drop_reason": null
+      },
+      {
+        "file_name": "public_up_to_150k_10_240930.csv",
+        "size_bytes": 410285658.0,
+        "content_hash": "aaf379fe44d65d12757adfd6ca9eb56524872c4065601c807b815bf0ec65e8be",
+        "kept": true,
+        "drop_reason": null
+      },
+      {
+        "file_name": "public_up_to_150k_11_240930.csv",
+        "size_bytes": 405702746.0,
+        "content_hash": "667c0cd842766fdc8456e93b470a807f35faa534de406c8983b442dab438bc38",
+        "kept": true,
+        "drop_reason": null
+      },
+      {
+        "file_name": "public_up_to_150k_12_240930.csv",
+        "size_bytes": 271182004.0,
+        "content_hash": "e0036c8de4d9cb3a228c19034fd8c79bf8f4c00a88bf4d43b04983f8a2cd78c2",
+        "kept": true,
+        "drop_reason": null
+      },
+      {
+        "file_name": "public_up_to_150k_1_240930.csv",
+        "size_bytes": 413938705.0,
+        "content_hash": "ef0024cf0f10588f05bdc8c201ec0d506184318a44fd9ea5ea7ed39ea69b5b46",
+        "kept": true,
+        "drop_reason": null
+      },
+      {
+        "file_name": "public_up_to_150k_2_240930.csv",
+        "size_bytes": 412495612.0,
+        "content_hash": "abd0d70cca510a16737db223aedc66189d2f45bbdfc75e6e651069b5e677f8cd",
+        "kept": true,
+        "drop_reason": null
+      },
+      {
+        "file_name": "public_up_to_150k_3_240930.csv",
+        "size_bytes": 412228470.0,
+        "content_hash": "bda9bcb411e07efaace1111ea0b3abc8c818a99443b01e2f1e19b7ac2db72726",
+        "kept": true,
+        "drop_reason": null
+      },
+      {
+        "file_name": "public_up_to_150k_4_240930.csv",
+        "size_bytes": 403417859.0,
+        "content_hash": "12fa3416d6f4697149ea1c652e5bb38a40150d4edb269eba4d7b70fb64b84d0e",
+        "kept": true,
+        "drop_reason": null
+      },
+      {
+        "file_name": "public_up_to_150k_5_240930.csv",
+        "size_bytes": 406175547.0,
+        "content_hash": "6ae1ed430bee6d202934f4b96c36b85b2f9153a0f805bd01438276ec254c435a",
+        "kept": true,
+        "drop_reason": null
+      },
+      {
+        "file_name": "public_up_to_150k_6_240930.csv",
+        "size_bytes": 411120417.0,
+        "content_hash": "d76a00e21b0565c9b6455eac9d709eca2bd1881b6020d872b90376c68c6d7f45",
+        "kept": true,
+        "drop_reason": null
+      },
+      {
+        "file_name": "public_up_to_150k_7_240930.csv",
+        "size_bytes": 405119643.0,
+        "content_hash": "e3f34244bb87ff06b761122bcfb6a670743024a720020018e0ed9e076dd15256",
+        "kept": true,
+        "drop_reason": null
+      },
+      {
+        "file_name": "public_up_to_150k_8_240930.csv",
+        "size_bytes": 410044760.0,
+        "content_hash": "835f4871fee13d189d00eb6509df65375e6419c061327de7b89df4d9b17ad704",
+        "kept": true,
+        "drop_reason": null
+      },
+      {
+        "file_name": "public_up_to_150k_9_240930.csv",
+        "size_bytes": 406277638.0,
+        "content_hash": "b5d091ac98ee177c1b749159dcbdc37716d8aa10f258dc316bb39b00c7c1d4f9",
+        "kept": true,
+        "drop_reason": null
+      }
+    ],
+    "file_audit": [
+      {
+        "file_name": "public_150k_plus_240930.csv",
+        "rows_read": 968524,
+        "state_hc_rows": 8064
+      },
+      {
+        "file_name": "public_up_to_150k_10_240930.csv",
+        "rows_read": 900000,
+        "state_hc_rows": 7460
+      },
+      {
+        "file_name": "public_up_to_150k_11_240930.csv",
+        "rows_read": 900000,
+        "state_hc_rows": 51024
+      },
+      {
+        "file_name": "public_up_to_150k_12_240930.csv",
+        "rows_read": 599686,
+        "state_hc_rows": 0
+      },
+      {
+        "file_name": "public_up_to_150k_1_240930.csv",
+        "rows_read": 900000,
+        "state_hc_rows": 0
+      },
+      {
+        "file_name": "public_up_to_150k_2_240930.csv",
+        "rows_read": 900000,
+        "state_hc_rows": 0
+      },
+      {
+        "file_name": "public_up_to_150k_3_240930.csv",
+        "rows_read": 900000,
+        "state_hc_rows": 0
+      },
+      {
+        "file_name": "public_up_to_150k_4_240930.csv",
+        "rows_read": 900000,
+        "state_hc_rows": 0
+      },
+      {
+        "file_name": "public_up_to_150k_5_240930.csv",
+        "rows_read": 900000,
+        "state_hc_rows": 0
+      },
+      {
+        "file_name": "public_up_to_150k_6_240930.csv",
+        "rows_read": 900000,
+        "state_hc_rows": 0
+      },
+      {
+        "file_name": "public_up_to_150k_7_240930.csv",
+        "rows_read": 900000,
+        "state_hc_rows": 0
+      },
+      {
+        "file_name": "public_up_to_150k_8_240930.csv",
+        "rows_read": 900000,
+        "state_hc_rows": 0
+      },
+      {
+        "file_name": "public_up_to_150k_9_240930.csv",
+        "rows_read": 900000,
+        "state_hc_rows": 1
+      }
+    ],
+    "total_national_rows": 11468210.0,
+    "total_national_dollars": 792601147273.549,
+    "state_hc_loans_all_years": 66549,
+    "state_hc_loans_2020": 38820,
+    "state_hc_dollars_2020": 4421582899.02,
+    "state_hc_loans_2021": 27729,
+    "state_sec62_loans_2020": 44746,
+    "state_sec62_dollars_2020": 4977119415.39,
+    "state_socwork_dollars_2020": 339628526.82,
+    "state_daycare_dollars_2020": 215907989.55,
+    "state_phase1_share_2020": 0.562258093607385,
+    "n_non_tx_banks": 4142,
+    "n_tx_cities_mapped": 3035,
+    "ic_share_all_years": 0.27853160828862944,
+    "ic_share_2020": 0.17666151468315303,
+    "ha_loans_all_years": 69,
+    "ha_loans_2020": 55,
+    "ha_loans_naics622": 58,
+    "ha_counties_2020": 51,
+    "n_zip_fallback": 0,
+    "n_unmatched": 2,
+    "dollars_unmatched": 97622.0,
+    "unmatched_sample": [
+      {
+        "naics3": "621",
+        "year": 2020,
+        "qtr": 2,
+        "amount": 66790.0,
+        "county_clean": null,
+        "zip5": "76506"
+      },
+      {
+        "naics3": "621",
+        "year": 2020,
+        "qtr": 2,
+        "amount": 30832.0,
+        "county_clean": null,
+        "zip5": null
+      }
+    ]
+  },
+  "fdic_audit": {
+    "n_branches": 6160,
+    "n_banked_counties": 250,
+    "n_unique_certs": 504,
+    "direct_match_dep_pct": 71.68981477830663
+  },
+  "prf_audit": {
+    "n_tx_attestations": 32500,
+    "total_tx_prf_dollars": 9647646602.0,
+    "matched_tx_prf_dollars": 9647599272.000006,
+    "match_pct": 99.99950941403695,
+    "n_sba_city_matches": 250,
+    "n_place_fallback_cities": 0
+  },
+  "nyt_audit": {
+    "n_unknown_dropped": 37,
+    "n_clamped_cases": 18,
+    "n_clamped_deaths": 8
+  },
+  "qa_stats": {
+    "n_total_counties": 254,
+    "n_analytic_counties": 205,
+    "n_excluded_counties": 49,
+    "n_recovered_by_naics62": 23,
+    "n_balanced_no_flip": 175,
+    "n_dfw_counties": 11,
+    "n_dfw_analytic": 11,
+    "dfw_emp_2019_share_pct": 27.313518612541444,
+    "dfw_ppp_2020_share_pct": 29.470433091167475,
+    "dfw_ppp_2020_total": 1303030860.2000008,
+    "dfw_ppp_loans_2020": 11855,
+    "tx_prf_total_dollars": 9647599272.000002,
+    "dfw_prf_total_dollars": 4403262213.195862,
+    "dfw_prf_share_pct": 45.64101481676737,
+    "n_covid_missing_post": 12,
+    "n_covid_zero_2020q1": 131,
+    "n_mob_workplaces_analytic_counties": 190,
+    "n_panel_full_rows": 6096,
+    "n_panel_monthly_rows": 18288,
+    "n_panel_19_20_obs": 1600,
+    "n_panel_24q_obs": 4752,
+    "n_panel_16q_obs": 3189
+  }
+}

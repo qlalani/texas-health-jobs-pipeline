@@ -1,0 +1,20 @@
+# Raw bulk downloads & intermediate layers stay local
+data/raw/*
+!data/raw/README.md
+data/bronze/
+data/silver/
+
+# Python environments & caches
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.env

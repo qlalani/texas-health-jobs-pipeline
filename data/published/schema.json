@@ -1,0 +1,4728 @@
+{
+  "county_table": {
+    "rows": 254,
+    "cols": 111,
+    "primary_key": [
+      "fips"
+    ],
+    "columns": [
+      {
+        "name": "fips",
+        "dtype": "String"
+      },
+      {
+        "name": "county_name",
+        "dtype": "String"
+      },
+      {
+        "name": "emp_2019_avg",
+        "dtype": "Float64"
+      },
+      {
+        "name": "payroll_2019_annual",
+        "dtype": "Float64"
+      },
+      {
+        "name": "estabs_2019_avg",
+        "dtype": "Float64"
+      },
+      {
+        "name": "emp_naics62_2019_avg",
+        "dtype": "Float64"
+      },
+      {
+        "name": "emp_2019_quarters_obs",
+        "dtype": "Int64"
+      },
+      {
+        "name": "emp_2019_any_suppressed",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "emp_2020_avg",
+        "dtype": "Float64"
+      },
+      {
+        "name": "emp_2020_quarters_obs",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_total_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_total_2020_ex_ic",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_loans_2020_ex_ic",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ic_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_total_2020_ex_ha",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ha_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ha_dollars_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_2020_q2",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_2020_q3",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_phase1_dollars_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_phase1_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_jobs_reported_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_payroll_proceed_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_total_2021",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_loans_2021",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ic_loans_2021",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ha_loans_2021",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_naics62_total_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_naics62_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_socwork_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_daycare_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ic_loan_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_phase1_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_phase1_loan_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "has_ha_borrower_2020",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "total_pop_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_total_pop_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "median_income_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "median_income_10k_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "gini_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "poverty_rate_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "bachelor_rate_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "elderly_rate_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "insured_rate_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "rucc_2013",
+        "dtype": "Int64"
+      },
+      {
+        "name": "rucc_desc",
+        "dtype": "String"
+      },
+      {
+        "name": "rural_flag",
+        "dtype": "Int64"
+      },
+      {
+        "name": "flipper_full_panel",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "has_local_govt_hosp_qcew",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "has_state_govt_hosp_qcew",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "flipper_2019_2020",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "cbp_est",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cbp_estab_lt500",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cbp_estab_lt500_share",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cbp_emp_lt500_share",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_total_dep_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_n_branches_2019",
+        "dtype": "Int64"
+      },
+      {
+        "name": "fdic_n_banks_2019",
+        "dtype": "Int64"
+      },
+      {
+        "name": "fdic_comm_dep_share_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_mega_dep_share_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_top4_dep_share_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_bartik_speed_iv",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_direct_match_dep_share",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_hhi_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_branches_per_10k_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "prf_total_dollars",
+        "dtype": "Float64"
+      },
+      {
+        "name": "prf_provider_equiv",
+        "dtype": "Float64"
+      },
+      {
+        "name": "covid_case_rate_2020_mean",
+        "dtype": "Float64"
+      },
+      {
+        "name": "covid_death_rate_2020_mean",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_workplaces_2020_mean",
+        "dtype": "Float64"
+      },
+      {
+        "name": "is_dfw",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "region_group",
+        "dtype": "String"
+      },
+      {
+        "name": "has_any_ha_flag",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "recovered_by_naics62",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "avg_estab_size_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "exclusion_reason",
+        "dtype": "String"
+      },
+      {
+        "name": "in_analytic_sample",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "ppp_intensity",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_intensity_ex_ic",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_intensity_ex_ha",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_emp_2019_avg",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_ppp_intensity",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_ppp_intensity_ex_ic",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_ppp_intensity_ex_ha",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_payroll_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_payroll_weeks_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "elig_payroll_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_elig_payroll_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_elig_weeks_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_estab_penetration_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "prf_per_worker_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "prf_payroll_share_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "asinh_prf_per_worker",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_intensity_win",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_payroll_weeks_win",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_elig_weeks_win",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_ppp_intensity_win",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_payroll_10wks",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_elig_10wks",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_tercile_chr",
+        "dtype": "String"
+      },
+      {
+        "name": "elig_tercile_chr",
+        "dtype": "String"
+      },
+      {
+        "name": "ppp_tercile_ex_ic",
+        "dtype": "String"
+      },
+      {
+        "name": "ppp_tercile_ex_ha",
+        "dtype": "String"
+      },
+      {
+        "name": "ppp_tercile",
+        "dtype": "String"
+      },
+      {
+        "name": "ppp_tercile_ordered",
+        "dtype": "String"
+      },
+      {
+        "name": "elig_tercile",
+        "dtype": "String"
+      },
+      {
+        "name": "elig_tercile_ordered",
+        "dtype": "String"
+      },
+      {
+        "name": "balanced_no_flip_19_20",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "z_log_emp_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "z_log_ppp_intensity",
+        "dtype": "Float64"
+      }
+    ]
+  },
+  "dfw_county_table": {
+    "rows": 11,
+    "cols": 29,
+    "primary_key": [
+      "fips"
+    ],
+    "columns": [
+      {
+        "name": "fips",
+        "dtype": "String"
+      },
+      {
+        "name": "county_name",
+        "dtype": "String"
+      },
+      {
+        "name": "in_analytic_sample",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "ppp_tercile_ordered",
+        "dtype": "String"
+      },
+      {
+        "name": "elig_tercile_ordered",
+        "dtype": "String"
+      },
+      {
+        "name": "rural_flag",
+        "dtype": "Int64"
+      },
+      {
+        "name": "emp_2019_avg",
+        "dtype": "Float64"
+      },
+      {
+        "name": "emp_2020_avg",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_total_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_intensity",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_payroll_weeks_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_elig_weeks_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_phase1_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cbp_emp_lt500_share",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_comm_dep_share_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_bartik_speed_iv",
+        "dtype": "Float64"
+      },
+      {
+        "name": "prf_total_dollars",
+        "dtype": "Float64"
+      },
+      {
+        "name": "prf_per_worker_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "z_log_emp_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "z_log_ppp_intensity",
+        "dtype": "Float64"
+      },
+      {
+        "name": "total_pop_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "median_income_10k_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "insured_rate_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "elderly_rate_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "covid_death_rate_2020_mean",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_workplaces_2020_mean",
+        "dtype": "Float64"
+      },
+      {
+        "name": "has_any_ha_flag",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "flipper_2019_2020",
+        "dtype": "Boolean"
+      }
+    ]
+  },
+  "dfw_vs_tx_summary": {
+    "rows": 3,
+    "cols": 24,
+    "primary_key": [],
+    "columns": [
+      {
+        "name": "region",
+        "dtype": "String"
+      },
+      {
+        "name": "n_counties",
+        "dtype": "Int64"
+      },
+      {
+        "name": "n_analytic",
+        "dtype": "Int64"
+      },
+      {
+        "name": "n_balanced_no_flip",
+        "dtype": "Int64"
+      },
+      {
+        "name": "pop_2019_total",
+        "dtype": "Float64"
+      },
+      {
+        "name": "pop_share_tx_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "emp_2019_total",
+        "dtype": "Float64"
+      },
+      {
+        "name": "emp_2019_share_tx_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mean_emp_2019_analytic",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_2020_total",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_2020_share_tx_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_loans_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "loans_share_tx_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "prf_total_dollars",
+        "dtype": "Float64"
+      },
+      {
+        "name": "prf_share_tx_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mean_ppp_intensity",
+        "dtype": "Float64"
+      },
+      {
+        "name": "median_ppp_intensity",
+        "dtype": "Float64"
+      },
+      {
+        "name": "weighted_ppp_intensity",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mean_elig_weeks",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mean_phase1_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mean_comm_bank_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mean_covid_death_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mean_mob_work_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "pct_ha_flag",
+        "dtype": "Float64"
+      }
+    ]
+  },
+  "exclusion_summary": {
+    "rows": 3,
+    "cols": 2,
+    "primary_key": [],
+    "columns": [
+      {
+        "name": "exclusion_reason",
+        "dtype": "String"
+      },
+      {
+        "name": "n_counties",
+        "dtype": "UInt32"
+      }
+    ]
+  },
+  "fdic_bank_summary": {
+    "rows": 504,
+    "cols": 10,
+    "primary_key": [
+      "cert",
+      "bank_label",
+      "asset_tier",
+      "direct_sba_match"
+    ],
+    "columns": [
+      {
+        "name": "cert",
+        "dtype": "String"
+      },
+      {
+        "name": "bank_label",
+        "dtype": "String"
+      },
+      {
+        "name": "asset_tier",
+        "dtype": "String"
+      },
+      {
+        "name": "direct_sba_match",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "tx_total_dep_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "tx_n_counties",
+        "dtype": "Int64"
+      },
+      {
+        "name": "tx_n_branches",
+        "dtype": "Int64"
+      },
+      {
+        "name": "mean_county_share",
+        "dtype": "Float64"
+      },
+      {
+        "name": "bank_speed_ltx",
+        "dtype": "Float64"
+      },
+      {
+        "name": "tx_dep_share",
+        "dtype": "Float64"
+      }
+    ]
+  },
+  "fdic_top_bank_shares": {
+    "rows": 147,
+    "cols": 26,
+    "primary_key": [
+      "fips"
+    ],
+    "columns": [
+      {
+        "name": "fips",
+        "dtype": "String"
+      },
+      {
+        "name": "s_628",
+        "dtype": "Float64"
+      },
+      {
+        "name": "s_3510",
+        "dtype": "Float64"
+      },
+      {
+        "name": "s_32188",
+        "dtype": "Float64"
+      },
+      {
+        "name": "s_3511",
+        "dtype": "Float64"
+      },
+      {
+        "name": "s_19048",
+        "dtype": "Float64"
+      },
+      {
+        "name": "s_5510",
+        "dtype": "Float64"
+      },
+      {
+        "name": "s_34383",
+        "dtype": "Float64"
+      },
+      {
+        "name": "s_16835",
+        "dtype": "Float64"
+      },
+      {
+        "name": "s_2270",
+        "dtype": "Float64"
+      },
+      {
+        "name": "s_4297",
+        "dtype": "Float64"
+      },
+      {
+        "name": "s_983",
+        "dtype": "Float64"
+      },
+      {
+        "name": "s_3076",
+        "dtype": "Float64"
+      },
+      {
+        "name": "s_17491",
+        "dtype": "Float64"
+      },
+      {
+        "name": "s_58006",
+        "dtype": "Float64"
+      },
+      {
+        "name": "s_29209",
+        "dtype": "Float64"
+      },
+      {
+        "name": "s_9846",
+        "dtype": "Float64"
+      },
+      {
+        "name": "s_7213",
+        "dtype": "Float64"
+      },
+      {
+        "name": "s_3066",
+        "dtype": "Float64"
+      },
+      {
+        "name": "s_19629",
+        "dtype": "Float64"
+      },
+      {
+        "name": "s_57665",
+        "dtype": "Float64"
+      },
+      {
+        "name": "s_4214",
+        "dtype": "Float64"
+      },
+      {
+        "name": "s_23220",
+        "dtype": "Float64"
+      },
+      {
+        "name": "s_14531",
+        "dtype": "Float64"
+      },
+      {
+        "name": "s_4999",
+        "dtype": "Float64"
+      },
+      {
+        "name": "s_5146",
+        "dtype": "Float64"
+      }
+    ]
+  },
+  "mob_qtr": {
+    "rows": 2513,
+    "cols": 10,
+    "primary_key": [
+      "fips",
+      "year",
+      "qtr"
+    ],
+    "columns": [
+      {
+        "name": "fips",
+        "dtype": "String"
+      },
+      {
+        "name": "year",
+        "dtype": "Int64"
+      },
+      {
+        "name": "qtr",
+        "dtype": "Int64"
+      },
+      {
+        "name": "mob_workplaces_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_retail_rec_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_grocery_pharm_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_transit_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_residential_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_parks_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_workplaces_days",
+        "dtype": "Int64"
+      }
+    ]
+  },
+  "nyt_county_qtr": {
+    "rows": 2906,
+    "cols": 10,
+    "primary_key": [
+      "fips",
+      "year",
+      "qtr"
+    ],
+    "columns": [
+      {
+        "name": "fips",
+        "dtype": "String"
+      },
+      {
+        "name": "year",
+        "dtype": "Int64"
+      },
+      {
+        "name": "qtr",
+        "dtype": "Int64"
+      },
+      {
+        "name": "cum_cases",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cum_deaths",
+        "dtype": "Float64"
+      },
+      {
+        "name": "new_cases",
+        "dtype": "Float64"
+      },
+      {
+        "name": "new_deaths",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cases_clamped",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "deaths_clamped",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "in_nyt_raw",
+        "dtype": "Boolean"
+      }
+    ]
+  },
+  "panel_2019_2020": {
+    "rows": 1600,
+    "cols": 171,
+    "primary_key": [
+      "fips",
+      "year",
+      "qtr"
+    ],
+    "columns": [
+      {
+        "name": "fips",
+        "dtype": "String"
+      },
+      {
+        "name": "year",
+        "dtype": "Int64"
+      },
+      {
+        "name": "qtr",
+        "dtype": "Int64"
+      },
+      {
+        "name": "county_name",
+        "dtype": "String"
+      },
+      {
+        "name": "n_subsectors_reported",
+        "dtype": "Int64"
+      },
+      {
+        "name": "n_subsectors_suppressed",
+        "dtype": "Int64"
+      },
+      {
+        "name": "n_subsectors_observed",
+        "dtype": "Int64"
+      },
+      {
+        "name": "any_subsector_suppressed",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "qtrly_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "total_qtrly_wages",
+        "dtype": "Float64"
+      },
+      {
+        "name": "qtrly_estabs",
+        "dtype": "Float64"
+      },
+      {
+        "name": "avg_wkly_wage",
+        "dtype": "Float64"
+      },
+      {
+        "name": "m1_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "m2_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "m3_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "local_govt_hc_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "local_govt_hc_estabs",
+        "dtype": "Float64"
+      },
+      {
+        "name": "local_govt_hc_present",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "local_govt_naics622_present",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "state_govt_hc_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "state_govt_naics622_present",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "priv_all_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "priv_all_wages",
+        "dtype": "Float64"
+      },
+      {
+        "name": "priv_naics62_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "priv_naics62_wages",
+        "dtype": "Float64"
+      },
+      {
+        "name": "priv_naics62_suppressed",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "priv_non_hc_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "flipper_2019_2020",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "flipper_full_panel",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "has_local_govt_hosp_qcew",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "has_state_govt_hosp_qcew",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "ppp_total_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_total_2020_ex_ic",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_loans_2020_ex_ic",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ic_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_total_2020_ex_ha",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ha_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ha_dollars_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_2020_q2",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_2020_q3",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_phase1_dollars_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_phase1_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_jobs_reported_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_payroll_proceed_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_total_2021",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_loans_2021",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ic_loans_2021",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ha_loans_2021",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_naics62_total_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_naics62_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_socwork_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_daycare_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ic_loan_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_phase1_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_phase1_loan_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "has_ha_borrower_2020",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "total_pop_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_total_pop_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "median_income_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "median_income_10k_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "gini_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "poverty_rate_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "bachelor_rate_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "elderly_rate_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "insured_rate_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "rucc_2013",
+        "dtype": "Int64"
+      },
+      {
+        "name": "rucc_desc",
+        "dtype": "String"
+      },
+      {
+        "name": "rural_flag",
+        "dtype": "Int64"
+      },
+      {
+        "name": "cbp_est",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cbp_estab_lt500",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cbp_estab_lt500_share",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cbp_emp_lt500_share",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_total_dep_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_n_branches_2019",
+        "dtype": "Int64"
+      },
+      {
+        "name": "fdic_n_banks_2019",
+        "dtype": "Int64"
+      },
+      {
+        "name": "fdic_comm_dep_share_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_mega_dep_share_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_top4_dep_share_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_bartik_speed_iv",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_direct_match_dep_share",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_hhi_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_branches_per_10k_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "prf_total_dollars",
+        "dtype": "Float64"
+      },
+      {
+        "name": "prf_provider_equiv",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cum_cases",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cum_deaths",
+        "dtype": "Float64"
+      },
+      {
+        "name": "new_cases",
+        "dtype": "Float64"
+      },
+      {
+        "name": "new_deaths",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cases_clamped",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "deaths_clamped",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "in_nyt_raw",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "mob_workplaces_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_retail_rec_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_grocery_pharm_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_transit_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_residential_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_parks_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_workplaces_days",
+        "dtype": "Int64"
+      },
+      {
+        "name": "time_id",
+        "dtype": "String"
+      },
+      {
+        "name": "time_num",
+        "dtype": "Int64"
+      },
+      {
+        "name": "event_qtr_19q4",
+        "dtype": "Int64"
+      },
+      {
+        "name": "event_qtr_20q1",
+        "dtype": "Int64"
+      },
+      {
+        "name": "event_qtr",
+        "dtype": "Int64"
+      },
+      {
+        "name": "trans_2020q1",
+        "dtype": "Int64"
+      },
+      {
+        "name": "reg1_lockin",
+        "dtype": "Int64"
+      },
+      {
+        "name": "reg2_expiry",
+        "dtype": "Int64"
+      },
+      {
+        "name": "reg3_recovery",
+        "dtype": "Int64"
+      },
+      {
+        "name": "post_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "post_any",
+        "dtype": "Int64"
+      },
+      {
+        "name": "covid_missing",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "covid_case_rate",
+        "dtype": "Float64"
+      },
+      {
+        "name": "covid_death_rate",
+        "dtype": "Float64"
+      },
+      {
+        "name": "asinh_covid_case_rate",
+        "dtype": "Float64"
+      },
+      {
+        "name": "asinh_covid_death_rate",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_workplaces_missing",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "mob_workplaces_panel",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_priv_non_hc_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "covid_case_rate_lag1",
+        "dtype": "Float64"
+      },
+      {
+        "name": "covid_death_rate_lag1",
+        "dtype": "Float64"
+      },
+      {
+        "name": "asinh_covid_death_rate_lag1",
+        "dtype": "Float64"
+      },
+      {
+        "name": "is_dfw",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "region_group",
+        "dtype": "String"
+      },
+      {
+        "name": "emp_2019_avg",
+        "dtype": "Float64"
+      },
+      {
+        "name": "emp_2020_avg",
+        "dtype": "Float64"
+      },
+      {
+        "name": "payroll_2019_annual",
+        "dtype": "Float64"
+      },
+      {
+        "name": "estabs_2019_avg",
+        "dtype": "Float64"
+      },
+      {
+        "name": "avg_estab_size_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "emp_naics62_2019_avg",
+        "dtype": "Float64"
+      },
+      {
+        "name": "recovered_by_naics62",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "in_analytic_sample",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "exclusion_reason",
+        "dtype": "String"
+      },
+      {
+        "name": "has_any_ha_flag",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "ppp_intensity",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_intensity_ex_ic",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_intensity_ex_ha",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_intensity_win",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_emp_2019_avg",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_ppp_intensity",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_ppp_intensity_ex_ic",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_ppp_intensity_ex_ha",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_ppp_intensity_win",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_payroll_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_payroll_weeks_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_payroll_weeks_win",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_payroll_10wks",
+        "dtype": "Float64"
+      },
+      {
+        "name": "elig_payroll_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_elig_payroll_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_elig_weeks_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_elig_weeks_win",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_elig_10wks",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_estab_penetration_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "prf_per_worker_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "prf_payroll_share_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "asinh_prf_per_worker",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_tercile_chr",
+        "dtype": "String"
+      },
+      {
+        "name": "ppp_tercile",
+        "dtype": "String"
+      },
+      {
+        "name": "ppp_tercile_ordered",
+        "dtype": "String"
+      },
+      {
+        "name": "elig_tercile_chr",
+        "dtype": "String"
+      },
+      {
+        "name": "elig_tercile",
+        "dtype": "String"
+      },
+      {
+        "name": "elig_tercile_ordered",
+        "dtype": "String"
+      },
+      {
+        "name": "ppp_tercile_ex_ic",
+        "dtype": "String"
+      },
+      {
+        "name": "ppp_tercile_ex_ha",
+        "dtype": "String"
+      },
+      {
+        "name": "z_log_emp_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "z_log_ppp_intensity",
+        "dtype": "Float64"
+      },
+      {
+        "name": "balanced_no_flip_19_20",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "log_qtrly_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_total_wages",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_avg_wkly_wage",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_estabs",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_naics62_emp",
+        "dtype": "Float64"
+      }
+    ]
+  },
+  "panel_event_16q": {
+    "rows": 3189,
+    "cols": 171,
+    "primary_key": [
+      "fips",
+      "year",
+      "qtr"
+    ],
+    "columns": [
+      {
+        "name": "fips",
+        "dtype": "String"
+      },
+      {
+        "name": "year",
+        "dtype": "Int64"
+      },
+      {
+        "name": "qtr",
+        "dtype": "Int64"
+      },
+      {
+        "name": "county_name",
+        "dtype": "String"
+      },
+      {
+        "name": "n_subsectors_reported",
+        "dtype": "Int64"
+      },
+      {
+        "name": "n_subsectors_suppressed",
+        "dtype": "Int64"
+      },
+      {
+        "name": "n_subsectors_observed",
+        "dtype": "Int64"
+      },
+      {
+        "name": "any_subsector_suppressed",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "qtrly_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "total_qtrly_wages",
+        "dtype": "Float64"
+      },
+      {
+        "name": "qtrly_estabs",
+        "dtype": "Float64"
+      },
+      {
+        "name": "avg_wkly_wage",
+        "dtype": "Float64"
+      },
+      {
+        "name": "m1_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "m2_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "m3_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "local_govt_hc_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "local_govt_hc_estabs",
+        "dtype": "Float64"
+      },
+      {
+        "name": "local_govt_hc_present",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "local_govt_naics622_present",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "state_govt_hc_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "state_govt_naics622_present",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "priv_all_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "priv_all_wages",
+        "dtype": "Float64"
+      },
+      {
+        "name": "priv_naics62_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "priv_naics62_wages",
+        "dtype": "Float64"
+      },
+      {
+        "name": "priv_naics62_suppressed",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "priv_non_hc_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "flipper_2019_2020",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "flipper_full_panel",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "has_local_govt_hosp_qcew",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "has_state_govt_hosp_qcew",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "ppp_total_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_total_2020_ex_ic",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_loans_2020_ex_ic",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ic_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_total_2020_ex_ha",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ha_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ha_dollars_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_2020_q2",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_2020_q3",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_phase1_dollars_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_phase1_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_jobs_reported_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_payroll_proceed_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_total_2021",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_loans_2021",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ic_loans_2021",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ha_loans_2021",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_naics62_total_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_naics62_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_socwork_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_daycare_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ic_loan_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_phase1_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_phase1_loan_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "has_ha_borrower_2020",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "total_pop_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_total_pop_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "median_income_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "median_income_10k_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "gini_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "poverty_rate_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "bachelor_rate_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "elderly_rate_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "insured_rate_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "rucc_2013",
+        "dtype": "Int64"
+      },
+      {
+        "name": "rucc_desc",
+        "dtype": "String"
+      },
+      {
+        "name": "rural_flag",
+        "dtype": "Int64"
+      },
+      {
+        "name": "cbp_est",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cbp_estab_lt500",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cbp_estab_lt500_share",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cbp_emp_lt500_share",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_total_dep_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_n_branches_2019",
+        "dtype": "Int64"
+      },
+      {
+        "name": "fdic_n_banks_2019",
+        "dtype": "Int64"
+      },
+      {
+        "name": "fdic_comm_dep_share_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_mega_dep_share_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_top4_dep_share_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_bartik_speed_iv",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_direct_match_dep_share",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_hhi_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_branches_per_10k_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "prf_total_dollars",
+        "dtype": "Float64"
+      },
+      {
+        "name": "prf_provider_equiv",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cum_cases",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cum_deaths",
+        "dtype": "Float64"
+      },
+      {
+        "name": "new_cases",
+        "dtype": "Float64"
+      },
+      {
+        "name": "new_deaths",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cases_clamped",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "deaths_clamped",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "in_nyt_raw",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "mob_workplaces_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_retail_rec_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_grocery_pharm_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_transit_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_residential_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_parks_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_workplaces_days",
+        "dtype": "Int64"
+      },
+      {
+        "name": "time_id",
+        "dtype": "String"
+      },
+      {
+        "name": "time_num",
+        "dtype": "Int64"
+      },
+      {
+        "name": "event_qtr_19q4",
+        "dtype": "Int64"
+      },
+      {
+        "name": "event_qtr_20q1",
+        "dtype": "Int64"
+      },
+      {
+        "name": "event_qtr",
+        "dtype": "Int64"
+      },
+      {
+        "name": "trans_2020q1",
+        "dtype": "Int64"
+      },
+      {
+        "name": "reg1_lockin",
+        "dtype": "Int64"
+      },
+      {
+        "name": "reg2_expiry",
+        "dtype": "Int64"
+      },
+      {
+        "name": "reg3_recovery",
+        "dtype": "Int64"
+      },
+      {
+        "name": "post_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "post_any",
+        "dtype": "Int64"
+      },
+      {
+        "name": "covid_missing",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "covid_case_rate",
+        "dtype": "Float64"
+      },
+      {
+        "name": "covid_death_rate",
+        "dtype": "Float64"
+      },
+      {
+        "name": "asinh_covid_case_rate",
+        "dtype": "Float64"
+      },
+      {
+        "name": "asinh_covid_death_rate",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_workplaces_missing",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "mob_workplaces_panel",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_priv_non_hc_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "covid_case_rate_lag1",
+        "dtype": "Float64"
+      },
+      {
+        "name": "covid_death_rate_lag1",
+        "dtype": "Float64"
+      },
+      {
+        "name": "asinh_covid_death_rate_lag1",
+        "dtype": "Float64"
+      },
+      {
+        "name": "is_dfw",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "region_group",
+        "dtype": "String"
+      },
+      {
+        "name": "emp_2019_avg",
+        "dtype": "Float64"
+      },
+      {
+        "name": "emp_2020_avg",
+        "dtype": "Float64"
+      },
+      {
+        "name": "payroll_2019_annual",
+        "dtype": "Float64"
+      },
+      {
+        "name": "estabs_2019_avg",
+        "dtype": "Float64"
+      },
+      {
+        "name": "avg_estab_size_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "emp_naics62_2019_avg",
+        "dtype": "Float64"
+      },
+      {
+        "name": "recovered_by_naics62",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "in_analytic_sample",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "exclusion_reason",
+        "dtype": "String"
+      },
+      {
+        "name": "has_any_ha_flag",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "ppp_intensity",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_intensity_ex_ic",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_intensity_ex_ha",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_intensity_win",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_emp_2019_avg",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_ppp_intensity",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_ppp_intensity_ex_ic",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_ppp_intensity_ex_ha",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_ppp_intensity_win",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_payroll_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_payroll_weeks_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_payroll_weeks_win",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_payroll_10wks",
+        "dtype": "Float64"
+      },
+      {
+        "name": "elig_payroll_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_elig_payroll_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_elig_weeks_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_elig_weeks_win",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_elig_10wks",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_estab_penetration_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "prf_per_worker_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "prf_payroll_share_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "asinh_prf_per_worker",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_tercile_chr",
+        "dtype": "String"
+      },
+      {
+        "name": "ppp_tercile",
+        "dtype": "String"
+      },
+      {
+        "name": "ppp_tercile_ordered",
+        "dtype": "String"
+      },
+      {
+        "name": "elig_tercile_chr",
+        "dtype": "String"
+      },
+      {
+        "name": "elig_tercile",
+        "dtype": "String"
+      },
+      {
+        "name": "elig_tercile_ordered",
+        "dtype": "String"
+      },
+      {
+        "name": "ppp_tercile_ex_ic",
+        "dtype": "String"
+      },
+      {
+        "name": "ppp_tercile_ex_ha",
+        "dtype": "String"
+      },
+      {
+        "name": "z_log_emp_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "z_log_ppp_intensity",
+        "dtype": "Float64"
+      },
+      {
+        "name": "balanced_no_flip_19_20",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "log_qtrly_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_total_wages",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_avg_wkly_wage",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_estabs",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_naics62_emp",
+        "dtype": "Float64"
+      }
+    ]
+  },
+  "panel_event_24q": {
+    "rows": 4752,
+    "cols": 171,
+    "primary_key": [
+      "fips",
+      "year",
+      "qtr"
+    ],
+    "columns": [
+      {
+        "name": "fips",
+        "dtype": "String"
+      },
+      {
+        "name": "year",
+        "dtype": "Int64"
+      },
+      {
+        "name": "qtr",
+        "dtype": "Int64"
+      },
+      {
+        "name": "county_name",
+        "dtype": "String"
+      },
+      {
+        "name": "n_subsectors_reported",
+        "dtype": "Int64"
+      },
+      {
+        "name": "n_subsectors_suppressed",
+        "dtype": "Int64"
+      },
+      {
+        "name": "n_subsectors_observed",
+        "dtype": "Int64"
+      },
+      {
+        "name": "any_subsector_suppressed",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "qtrly_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "total_qtrly_wages",
+        "dtype": "Float64"
+      },
+      {
+        "name": "qtrly_estabs",
+        "dtype": "Float64"
+      },
+      {
+        "name": "avg_wkly_wage",
+        "dtype": "Float64"
+      },
+      {
+        "name": "m1_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "m2_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "m3_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "local_govt_hc_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "local_govt_hc_estabs",
+        "dtype": "Float64"
+      },
+      {
+        "name": "local_govt_hc_present",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "local_govt_naics622_present",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "state_govt_hc_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "state_govt_naics622_present",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "priv_all_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "priv_all_wages",
+        "dtype": "Float64"
+      },
+      {
+        "name": "priv_naics62_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "priv_naics62_wages",
+        "dtype": "Float64"
+      },
+      {
+        "name": "priv_naics62_suppressed",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "priv_non_hc_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "flipper_2019_2020",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "flipper_full_panel",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "has_local_govt_hosp_qcew",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "has_state_govt_hosp_qcew",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "ppp_total_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_total_2020_ex_ic",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_loans_2020_ex_ic",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ic_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_total_2020_ex_ha",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ha_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ha_dollars_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_2020_q2",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_2020_q3",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_phase1_dollars_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_phase1_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_jobs_reported_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_payroll_proceed_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_total_2021",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_loans_2021",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ic_loans_2021",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ha_loans_2021",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_naics62_total_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_naics62_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_socwork_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_daycare_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ic_loan_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_phase1_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_phase1_loan_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "has_ha_borrower_2020",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "total_pop_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_total_pop_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "median_income_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "median_income_10k_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "gini_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "poverty_rate_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "bachelor_rate_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "elderly_rate_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "insured_rate_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "rucc_2013",
+        "dtype": "Int64"
+      },
+      {
+        "name": "rucc_desc",
+        "dtype": "String"
+      },
+      {
+        "name": "rural_flag",
+        "dtype": "Int64"
+      },
+      {
+        "name": "cbp_est",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cbp_estab_lt500",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cbp_estab_lt500_share",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cbp_emp_lt500_share",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_total_dep_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_n_branches_2019",
+        "dtype": "Int64"
+      },
+      {
+        "name": "fdic_n_banks_2019",
+        "dtype": "Int64"
+      },
+      {
+        "name": "fdic_comm_dep_share_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_mega_dep_share_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_top4_dep_share_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_bartik_speed_iv",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_direct_match_dep_share",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_hhi_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_branches_per_10k_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "prf_total_dollars",
+        "dtype": "Float64"
+      },
+      {
+        "name": "prf_provider_equiv",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cum_cases",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cum_deaths",
+        "dtype": "Float64"
+      },
+      {
+        "name": "new_cases",
+        "dtype": "Float64"
+      },
+      {
+        "name": "new_deaths",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cases_clamped",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "deaths_clamped",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "in_nyt_raw",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "mob_workplaces_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_retail_rec_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_grocery_pharm_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_transit_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_residential_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_parks_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_workplaces_days",
+        "dtype": "Int64"
+      },
+      {
+        "name": "time_id",
+        "dtype": "String"
+      },
+      {
+        "name": "time_num",
+        "dtype": "Int64"
+      },
+      {
+        "name": "event_qtr_19q4",
+        "dtype": "Int64"
+      },
+      {
+        "name": "event_qtr_20q1",
+        "dtype": "Int64"
+      },
+      {
+        "name": "event_qtr",
+        "dtype": "Int64"
+      },
+      {
+        "name": "trans_2020q1",
+        "dtype": "Int64"
+      },
+      {
+        "name": "reg1_lockin",
+        "dtype": "Int64"
+      },
+      {
+        "name": "reg2_expiry",
+        "dtype": "Int64"
+      },
+      {
+        "name": "reg3_recovery",
+        "dtype": "Int64"
+      },
+      {
+        "name": "post_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "post_any",
+        "dtype": "Int64"
+      },
+      {
+        "name": "covid_missing",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "covid_case_rate",
+        "dtype": "Float64"
+      },
+      {
+        "name": "covid_death_rate",
+        "dtype": "Float64"
+      },
+      {
+        "name": "asinh_covid_case_rate",
+        "dtype": "Float64"
+      },
+      {
+        "name": "asinh_covid_death_rate",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_workplaces_missing",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "mob_workplaces_panel",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_priv_non_hc_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "covid_case_rate_lag1",
+        "dtype": "Float64"
+      },
+      {
+        "name": "covid_death_rate_lag1",
+        "dtype": "Float64"
+      },
+      {
+        "name": "asinh_covid_death_rate_lag1",
+        "dtype": "Float64"
+      },
+      {
+        "name": "is_dfw",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "region_group",
+        "dtype": "String"
+      },
+      {
+        "name": "emp_2019_avg",
+        "dtype": "Float64"
+      },
+      {
+        "name": "emp_2020_avg",
+        "dtype": "Float64"
+      },
+      {
+        "name": "payroll_2019_annual",
+        "dtype": "Float64"
+      },
+      {
+        "name": "estabs_2019_avg",
+        "dtype": "Float64"
+      },
+      {
+        "name": "avg_estab_size_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "emp_naics62_2019_avg",
+        "dtype": "Float64"
+      },
+      {
+        "name": "recovered_by_naics62",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "in_analytic_sample",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "exclusion_reason",
+        "dtype": "String"
+      },
+      {
+        "name": "has_any_ha_flag",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "ppp_intensity",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_intensity_ex_ic",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_intensity_ex_ha",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_intensity_win",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_emp_2019_avg",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_ppp_intensity",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_ppp_intensity_ex_ic",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_ppp_intensity_ex_ha",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_ppp_intensity_win",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_payroll_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_payroll_weeks_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_payroll_weeks_win",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_payroll_10wks",
+        "dtype": "Float64"
+      },
+      {
+        "name": "elig_payroll_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_elig_payroll_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_elig_weeks_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_elig_weeks_win",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_elig_10wks",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_estab_penetration_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "prf_per_worker_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "prf_payroll_share_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "asinh_prf_per_worker",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_tercile_chr",
+        "dtype": "String"
+      },
+      {
+        "name": "ppp_tercile",
+        "dtype": "String"
+      },
+      {
+        "name": "ppp_tercile_ordered",
+        "dtype": "String"
+      },
+      {
+        "name": "elig_tercile_chr",
+        "dtype": "String"
+      },
+      {
+        "name": "elig_tercile",
+        "dtype": "String"
+      },
+      {
+        "name": "elig_tercile_ordered",
+        "dtype": "String"
+      },
+      {
+        "name": "ppp_tercile_ex_ic",
+        "dtype": "String"
+      },
+      {
+        "name": "ppp_tercile_ex_ha",
+        "dtype": "String"
+      },
+      {
+        "name": "z_log_emp_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "z_log_ppp_intensity",
+        "dtype": "Float64"
+      },
+      {
+        "name": "balanced_no_flip_19_20",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "log_qtrly_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_total_wages",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_avg_wkly_wage",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_estabs",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_naics62_emp",
+        "dtype": "Float64"
+      }
+    ]
+  },
+  "panel_full": {
+    "rows": 6096,
+    "cols": 171,
+    "primary_key": [
+      "fips",
+      "year",
+      "qtr"
+    ],
+    "columns": [
+      {
+        "name": "fips",
+        "dtype": "String"
+      },
+      {
+        "name": "year",
+        "dtype": "Int64"
+      },
+      {
+        "name": "qtr",
+        "dtype": "Int64"
+      },
+      {
+        "name": "county_name",
+        "dtype": "String"
+      },
+      {
+        "name": "n_subsectors_reported",
+        "dtype": "Int64"
+      },
+      {
+        "name": "n_subsectors_suppressed",
+        "dtype": "Int64"
+      },
+      {
+        "name": "n_subsectors_observed",
+        "dtype": "Int64"
+      },
+      {
+        "name": "any_subsector_suppressed",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "qtrly_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "total_qtrly_wages",
+        "dtype": "Float64"
+      },
+      {
+        "name": "qtrly_estabs",
+        "dtype": "Float64"
+      },
+      {
+        "name": "avg_wkly_wage",
+        "dtype": "Float64"
+      },
+      {
+        "name": "m1_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "m2_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "m3_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "local_govt_hc_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "local_govt_hc_estabs",
+        "dtype": "Float64"
+      },
+      {
+        "name": "local_govt_hc_present",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "local_govt_naics622_present",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "state_govt_hc_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "state_govt_naics622_present",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "priv_all_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "priv_all_wages",
+        "dtype": "Float64"
+      },
+      {
+        "name": "priv_naics62_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "priv_naics62_wages",
+        "dtype": "Float64"
+      },
+      {
+        "name": "priv_naics62_suppressed",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "priv_non_hc_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "flipper_2019_2020",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "flipper_full_panel",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "has_local_govt_hosp_qcew",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "has_state_govt_hosp_qcew",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "ppp_total_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_total_2020_ex_ic",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_loans_2020_ex_ic",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ic_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_total_2020_ex_ha",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ha_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ha_dollars_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_2020_q2",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_2020_q3",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_phase1_dollars_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_phase1_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_jobs_reported_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_payroll_proceed_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_total_2021",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_loans_2021",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ic_loans_2021",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ha_loans_2021",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_naics62_total_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_naics62_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_socwork_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_daycare_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ic_loan_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_phase1_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_phase1_loan_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "has_ha_borrower_2020",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "total_pop_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_total_pop_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "median_income_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "median_income_10k_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "gini_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "poverty_rate_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "bachelor_rate_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "elderly_rate_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "insured_rate_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "rucc_2013",
+        "dtype": "Int64"
+      },
+      {
+        "name": "rucc_desc",
+        "dtype": "String"
+      },
+      {
+        "name": "rural_flag",
+        "dtype": "Int64"
+      },
+      {
+        "name": "cbp_est",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cbp_estab_lt500",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cbp_estab_lt500_share",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cbp_emp_lt500_share",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_total_dep_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_n_branches_2019",
+        "dtype": "Int64"
+      },
+      {
+        "name": "fdic_n_banks_2019",
+        "dtype": "Int64"
+      },
+      {
+        "name": "fdic_comm_dep_share_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_mega_dep_share_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_top4_dep_share_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_bartik_speed_iv",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_direct_match_dep_share",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_hhi_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_branches_per_10k_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "prf_total_dollars",
+        "dtype": "Float64"
+      },
+      {
+        "name": "prf_provider_equiv",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cum_cases",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cum_deaths",
+        "dtype": "Float64"
+      },
+      {
+        "name": "new_cases",
+        "dtype": "Float64"
+      },
+      {
+        "name": "new_deaths",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cases_clamped",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "deaths_clamped",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "in_nyt_raw",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "mob_workplaces_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_retail_rec_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_grocery_pharm_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_transit_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_residential_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_parks_pct",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_workplaces_days",
+        "dtype": "Int64"
+      },
+      {
+        "name": "time_id",
+        "dtype": "String"
+      },
+      {
+        "name": "time_num",
+        "dtype": "Int64"
+      },
+      {
+        "name": "event_qtr_19q4",
+        "dtype": "Int64"
+      },
+      {
+        "name": "event_qtr_20q1",
+        "dtype": "Int64"
+      },
+      {
+        "name": "event_qtr",
+        "dtype": "Int64"
+      },
+      {
+        "name": "trans_2020q1",
+        "dtype": "Int64"
+      },
+      {
+        "name": "reg1_lockin",
+        "dtype": "Int64"
+      },
+      {
+        "name": "reg2_expiry",
+        "dtype": "Int64"
+      },
+      {
+        "name": "reg3_recovery",
+        "dtype": "Int64"
+      },
+      {
+        "name": "post_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "post_any",
+        "dtype": "Int64"
+      },
+      {
+        "name": "covid_missing",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "covid_case_rate",
+        "dtype": "Float64"
+      },
+      {
+        "name": "covid_death_rate",
+        "dtype": "Float64"
+      },
+      {
+        "name": "asinh_covid_case_rate",
+        "dtype": "Float64"
+      },
+      {
+        "name": "asinh_covid_death_rate",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_workplaces_missing",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "mob_workplaces_panel",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_priv_non_hc_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "covid_case_rate_lag1",
+        "dtype": "Float64"
+      },
+      {
+        "name": "covid_death_rate_lag1",
+        "dtype": "Float64"
+      },
+      {
+        "name": "asinh_covid_death_rate_lag1",
+        "dtype": "Float64"
+      },
+      {
+        "name": "is_dfw",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "region_group",
+        "dtype": "String"
+      },
+      {
+        "name": "emp_2019_avg",
+        "dtype": "Float64"
+      },
+      {
+        "name": "emp_2020_avg",
+        "dtype": "Float64"
+      },
+      {
+        "name": "payroll_2019_annual",
+        "dtype": "Float64"
+      },
+      {
+        "name": "estabs_2019_avg",
+        "dtype": "Float64"
+      },
+      {
+        "name": "avg_estab_size_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "emp_naics62_2019_avg",
+        "dtype": "Float64"
+      },
+      {
+        "name": "recovered_by_naics62",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "in_analytic_sample",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "exclusion_reason",
+        "dtype": "String"
+      },
+      {
+        "name": "has_any_ha_flag",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "ppp_intensity",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_intensity_ex_ic",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_intensity_ex_ha",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_intensity_win",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_emp_2019_avg",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_ppp_intensity",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_ppp_intensity_ex_ic",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_ppp_intensity_ex_ha",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_ppp_intensity_win",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_payroll_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_payroll_weeks_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_payroll_weeks_win",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_payroll_10wks",
+        "dtype": "Float64"
+      },
+      {
+        "name": "elig_payroll_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_elig_payroll_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_elig_weeks_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_elig_weeks_win",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_elig_10wks",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_estab_penetration_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "prf_per_worker_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "prf_payroll_share_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "asinh_prf_per_worker",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_tercile_chr",
+        "dtype": "String"
+      },
+      {
+        "name": "ppp_tercile",
+        "dtype": "String"
+      },
+      {
+        "name": "ppp_tercile_ordered",
+        "dtype": "String"
+      },
+      {
+        "name": "elig_tercile_chr",
+        "dtype": "String"
+      },
+      {
+        "name": "elig_tercile",
+        "dtype": "String"
+      },
+      {
+        "name": "elig_tercile_ordered",
+        "dtype": "String"
+      },
+      {
+        "name": "ppp_tercile_ex_ic",
+        "dtype": "String"
+      },
+      {
+        "name": "ppp_tercile_ex_ha",
+        "dtype": "String"
+      },
+      {
+        "name": "z_log_emp_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "z_log_ppp_intensity",
+        "dtype": "Float64"
+      },
+      {
+        "name": "balanced_no_flip_19_20",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "log_qtrly_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_total_wages",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_avg_wkly_wage",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_estabs",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_naics62_emp",
+        "dtype": "Float64"
+      }
+    ]
+  },
+  "panel_monthly_hc": {
+    "rows": 18288,
+    "cols": 30,
+    "primary_key": [
+      "fips",
+      "year",
+      "month"
+    ],
+    "columns": [
+      {
+        "name": "fips",
+        "dtype": "String"
+      },
+      {
+        "name": "year",
+        "dtype": "Int64"
+      },
+      {
+        "name": "month",
+        "dtype": "Int64"
+      },
+      {
+        "name": "qtr",
+        "dtype": "Int64"
+      },
+      {
+        "name": "sector_code",
+        "dtype": "String"
+      },
+      {
+        "name": "is_suppressed",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "emp_monthly",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sector_is_hc",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "sector_is_nolock",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "sec_in_sample",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "sec_emp_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sec_elig_10wks",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sec_payroll_10wks",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sec_log_ppp_intensity",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_p1_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cbp_emp_lt500_share",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_comm_dep_share_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_bartik_speed_iv",
+        "dtype": "Float64"
+      },
+      {
+        "name": "asinh_prf_per_worker",
+        "dtype": "Float64"
+      },
+      {
+        "name": "is_dfw",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "rural_flag",
+        "dtype": "Int64"
+      },
+      {
+        "name": "log_total_pop_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "median_income_10k_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "gini_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "insured_rate_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "elderly_rate_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ym_id",
+        "dtype": "String"
+      },
+      {
+        "name": "event_month",
+        "dtype": "Int64"
+      },
+      {
+        "name": "log_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "county_sector_id",
+        "dtype": "String"
+      }
+    ]
+  },
+  "panel_subsector": {
+    "rows": 18288,
+    "cols": 44,
+    "primary_key": [
+      "fips",
+      "naics3",
+      "year",
+      "qtr"
+    ],
+    "columns": [
+      {
+        "name": "fips",
+        "dtype": "String"
+      },
+      {
+        "name": "naics3",
+        "dtype": "String"
+      },
+      {
+        "name": "year",
+        "dtype": "Int64"
+      },
+      {
+        "name": "qtr",
+        "dtype": "Int64"
+      },
+      {
+        "name": "disclosure_code",
+        "dtype": "String"
+      },
+      {
+        "name": "m1",
+        "dtype": "Float64"
+      },
+      {
+        "name": "m2",
+        "dtype": "Float64"
+      },
+      {
+        "name": "m3",
+        "dtype": "Float64"
+      },
+      {
+        "name": "wages_raw",
+        "dtype": "Float64"
+      },
+      {
+        "name": "avg_wkly_wage_raw",
+        "dtype": "Float64"
+      },
+      {
+        "name": "estabs_raw",
+        "dtype": "Float64"
+      },
+      {
+        "name": "is_suppressed",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "m1_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "m2_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "m3_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "qtrly_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "total_qtrly_wages",
+        "dtype": "Float64"
+      },
+      {
+        "name": "avg_wkly_wage",
+        "dtype": "Float64"
+      },
+      {
+        "name": "qtrly_estabs",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_total_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_total_2020_ex_ic",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_total_2020_ex_ha",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_phase1_dollars_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_jobs_reported_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_phase1_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sub_emp_2019_avg",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sub_elig_10wks",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_total_pop_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "gini_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "median_income_10k_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "total_pop_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "is_dfw",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "post_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "reg1_lockin",
+        "dtype": "Int64"
+      },
+      {
+        "name": "reg2_expiry",
+        "dtype": "Int64"
+      },
+      {
+        "name": "reg3_recovery",
+        "dtype": "Int64"
+      },
+      {
+        "name": "trans_2020q1",
+        "dtype": "Int64"
+      },
+      {
+        "name": "covid_death_rate",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_workplaces_panel",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sub_ppp_intensity",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_qtrly_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_sub_ppp_intensity",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sub_tercile",
+        "dtype": "String"
+      }
+    ]
+  },
+  "panel_tiers_monthly": {
+    "rows": 271656,
+    "cols": 30,
+    "primary_key": [
+      "fips",
+      "year",
+      "month",
+      "sector_code"
+    ],
+    "columns": [
+      {
+        "name": "fips",
+        "dtype": "String"
+      },
+      {
+        "name": "year",
+        "dtype": "Int64"
+      },
+      {
+        "name": "qtr",
+        "dtype": "Int64"
+      },
+      {
+        "name": "month",
+        "dtype": "Int64"
+      },
+      {
+        "name": "sector_code",
+        "dtype": "String"
+      },
+      {
+        "name": "is_suppressed",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "emp_monthly",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sector_is_hc",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "sector_is_nolock",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "sec_in_sample",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "sec_emp_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sec_elig_10wks",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sec_payroll_10wks",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sec_log_ppp_intensity",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_p1_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cbp_emp_lt500_share",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_comm_dep_share_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_bartik_speed_iv",
+        "dtype": "Float64"
+      },
+      {
+        "name": "asinh_prf_per_worker",
+        "dtype": "Float64"
+      },
+      {
+        "name": "is_dfw",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "rural_flag",
+        "dtype": "Int64"
+      },
+      {
+        "name": "log_total_pop_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "median_income_10k_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "gini_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "insured_rate_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "elderly_rate_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ym_id",
+        "dtype": "String"
+      },
+      {
+        "name": "event_month",
+        "dtype": "Int64"
+      },
+      {
+        "name": "log_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "county_sector_id",
+        "dtype": "String"
+      }
+    ]
+  },
+  "panel_tiers_qtr": {
+    "rows": 90552,
+    "cols": 67,
+    "primary_key": [
+      "fips",
+      "year",
+      "qtr",
+      "sector_code"
+    ],
+    "columns": [
+      {
+        "name": "fips",
+        "dtype": "String"
+      },
+      {
+        "name": "year",
+        "dtype": "Int64"
+      },
+      {
+        "name": "qtr",
+        "dtype": "Int64"
+      },
+      {
+        "name": "sector_code",
+        "dtype": "String"
+      },
+      {
+        "name": "is_suppressed",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "qtrly_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "total_qtrly_wages",
+        "dtype": "Float64"
+      },
+      {
+        "name": "avg_wkly_wage",
+        "dtype": "Float64"
+      },
+      {
+        "name": "qtrly_estabs",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sec_emp_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sec_payroll_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sec_estabs_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_total_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_ex_ic_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_ex_ha_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_p1_dollars_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_p1_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_jobs_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_total_2021",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_loans_2021",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_p1_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cbp_est",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cbp_estab_lt500",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cbp_estab_lt500_share",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cbp_emp_lt500_share",
+        "dtype": "Float64"
+      },
+      {
+        "name": "is_dfw",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "rural_flag",
+        "dtype": "Int64"
+      },
+      {
+        "name": "log_total_pop_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "median_income_10k_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "gini_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "insured_rate_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "elderly_rate_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_comm_dep_share_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_mega_dep_share_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_bartik_speed_iv",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_branches_per_10k_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "prf_total_dollars",
+        "dtype": "Float64"
+      },
+      {
+        "name": "prf_per_worker_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "asinh_prf_per_worker",
+        "dtype": "Float64"
+      },
+      {
+        "name": "has_any_ha_flag",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "has_state_govt_hosp_qcew",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "sector_is_hc",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "sector_is_nolock",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "sec_avg_estab_size_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sec_in_sample",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "sec_ppp_intensity",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sec_log_ppp_intensity",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sec_payroll_weeks",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sec_elig_payroll_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sec_elig_weeks",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sec_payroll_weeks_win",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sec_elig_weeks_win",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sec_payroll_10wks",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sec_elig_10wks",
+        "dtype": "Float64"
+      },
+      {
+        "name": "time_id",
+        "dtype": "String"
+      },
+      {
+        "name": "event_qtr_19q4",
+        "dtype": "Int64"
+      },
+      {
+        "name": "trans_2020q1",
+        "dtype": "Int64"
+      },
+      {
+        "name": "reg1_lockin",
+        "dtype": "Int64"
+      },
+      {
+        "name": "reg2_expiry",
+        "dtype": "Int64"
+      },
+      {
+        "name": "reg3_recovery",
+        "dtype": "Int64"
+      },
+      {
+        "name": "log_priv_non_hc_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "asinh_covid_death_rate_lag1",
+        "dtype": "Float64"
+      },
+      {
+        "name": "mob_workplaces_panel",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_emp",
+        "dtype": "Float64"
+      },
+      {
+        "name": "log_wages",
+        "dtype": "Float64"
+      },
+      {
+        "name": "county_sector_id",
+        "dtype": "String"
+      }
+    ]
+  },
+  "sba_national_naics2_shares": {
+    "rows": 7,
+    "cols": 4,
+    "primary_key": [],
+    "columns": [
+      {
+        "name": "sector",
+        "dtype": "String"
+      },
+      {
+        "name": "total_dollars",
+        "dtype": "Float64"
+      },
+      {
+        "name": "share",
+        "dtype": "Float64"
+      },
+      {
+        "name": "pct",
+        "dtype": "Float64"
+      }
+    ]
+  },
+  "tercile_cutoffs": {
+    "rows": 3,
+    "cols": 5,
+    "primary_key": [],
+    "columns": [
+      {
+        "name": "ppp_tercile_ordered",
+        "dtype": "String"
+      },
+      {
+        "name": "n_counties",
+        "dtype": "Int64"
+      },
+      {
+        "name": "min_intensity",
+        "dtype": "Float64"
+      },
+      {
+        "name": "max_intensity",
+        "dtype": "Float64"
+      },
+      {
+        "name": "median_intensity",
+        "dtype": "Float64"
+      }
+    ]
+  },
+  "tier_county_meta": {
+    "rows": 4318,
+    "cols": 48,
+    "primary_key": [
+      "fips",
+      "sector_code"
+    ],
+    "columns": [
+      {
+        "name": "fips",
+        "dtype": "String"
+      },
+      {
+        "name": "sector_code",
+        "dtype": "String"
+      },
+      {
+        "name": "sec_emp_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sec_payroll_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sec_estabs_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_total_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_ex_ic_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_ex_ha_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_p1_dollars_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_p1_loans_2020",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_jobs_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_total_2021",
+        "dtype": "Float64"
+      },
+      {
+        "name": "ppp_loans_2021",
+        "dtype": "Int64"
+      },
+      {
+        "name": "ppp_p1_share_2020",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cbp_est",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cbp_estab_lt500",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cbp_estab_lt500_share",
+        "dtype": "Float64"
+      },
+      {
+        "name": "cbp_emp_lt500_share",
+        "dtype": "Float64"
+      },
+      {
+        "name": "is_dfw",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "rural_flag",
+        "dtype": "Int64"
+      },
+      {
+        "name": "log_total_pop_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "median_income_10k_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "gini_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "insured_rate_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "elderly_rate_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_comm_dep_share_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_mega_dep_share_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_bartik_speed_iv",
+        "dtype": "Float64"
+      },
+      {
+        "name": "fdic_branches_per_10k_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "prf_total_dollars",
+        "dtype": "Float64"
+      },
+      {
+        "name": "prf_per_worker_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "asinh_prf_per_worker",
+        "dtype": "Float64"
+      },
+      {
+        "name": "has_any_ha_flag",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "has_state_govt_hosp_qcew",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "sector_is_hc",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "sector_is_nolock",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "sec_avg_estab_size_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sec_in_sample",
+        "dtype": "Boolean"
+      },
+      {
+        "name": "sec_ppp_intensity",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sec_log_ppp_intensity",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sec_payroll_weeks",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sec_elig_payroll_2019",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sec_elig_weeks",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sec_payroll_weeks_win",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sec_elig_weeks_win",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sec_payroll_10wks",
+        "dtype": "Float64"
+      },
+      {
+        "name": "sec_elig_10wks",
+        "dtype": "Float64"
+      }
+    ]
+  }
+}
